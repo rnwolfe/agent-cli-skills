@@ -1,0 +1,11 @@
+{
+  "name": "agent-cli-skills",
+  "owner": { "name": "Ryan Wolfe", "url": "https://github.com/rnwolfe" },
+  "plugins": [
+    {
+      "name": "agent-cli-skills",
+      "source": ".",
+      "description": "Skills for the agent-CLI fleet — bootstraps + drives each tool (read-only)."
+    }
+  ]
+}
